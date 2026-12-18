@@ -1,1 +1,69 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&display=swap');
 @import "tailwindcss";
+
+@font-face {
+    font-family: 'BiroScriptreduced';
+    src: url('/Biro_Script_reduced.eot');
+    src: url('/Biro_Script_reduced.eot?#iefix') format('embedded-opentype'),
+         url('/Biro_Script_reduced.woff') format('woff'),
+         url('/Biro_Script_reduced.ttf') format('truetype'),
+         url('/Biro_Script_reduced.svg#BiroScriptreduced') format('svg');
+    font-weight: 400;
+    font-style: italic;
+}
+
+/******** Theme ********/
+
+@theme {
+    --text-sm: 0.875rem; /* 14px */
+    --text-base: 1rem; /* 16px */
+    --text-md: 1.5rem; /* 24px */
+    --text-lg: 1.75rem; /* 28px */
+    --text-xl: 2rem; /* 30px */
+    --text-2xl: clamp(2.5rem, 2.321rem + 0.893vw, 3.125rem); /* 50px|40px */
+    --text-3xl: clamp(2.875rem, 2.625rem + 1.25vw, 3.75rem); /* 60px|46px */
+
+    --font-serif: "BiroScriptreduced", serif;
+    --font-sans: "Outfit", sans-serif;
+
+    --color-black: #373832;
+    --color-taupe: #A39081CC;
+    --color-pale-taupe: #D8D2CC;
+    --color-off-white: #E5E0DB;
+    --color-chalk: #ECE9E6;
+    --color-cream: #F7F5F3;
+    --color-seashell: #F9F8F6;
+
+    --spacing-2xs: 0.5rem; /* 8px */
+    --spacing-xs: 1rem; /* 16px */
+    --spacing-sm: 1.5rem; /* 24px */
+    --spacing-md: clamp(1.5rem, 1.357rem + 0.714vw, 2rem); /* 32px|24px */
+    --spacing-lg: clamp(2rem, 1.857rem + 0.714vw, 2.5rem); /* 40px|32px */
+    --spacing-xl: clamp(1.875rem, 1.339rem + 2.679vw, 3.75rem); /* 60px|40px */
+}
+
+@utility container {
+  @apply px-5 mx-auto max-w-[80rem] lg:px-20;
+}
+
+@utility button {
+  @apply font-serif leading-tight;
+}
+
+body {
+  @apply bg-seashell text-black text-base;
+}
+
+/******** Elements ********/
+
+h1 {
+  @apply text-3xl font-serif leading-none;
+}
+
+h2 {
+  @apply text-2xl font-serif leading-tight;
+}
+
+h3 {
+  @apply text-xl font-serif leading-tight;
+}
