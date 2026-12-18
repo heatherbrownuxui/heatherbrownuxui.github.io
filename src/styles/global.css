@@ -19,9 +19,10 @@
     --text-base: 1rem; /* 16px */
     --text-md: 1.5rem; /* 24px */
     --text-lg: 1.75rem; /* 28px */
-    --text-xl: 2rem; /* 30px */
-    --text-2xl: clamp(2.5rem, 2.321rem + 0.893vw, 3.125rem); /* 50px|40px */
-    --text-3xl: clamp(2.875rem, 2.625rem + 1.25vw, 3.75rem); /* 60px|46px */
+    --text-xl: 1.875rem; /* 30px */
+    --text-2xl: 2rem; /* 32px */
+    --text-3xl: clamp(2.5rem, 2.321rem + 0.893vw, 3.125rem); /* 50px|40px */
+    --text-4xl: clamp(2.875rem, 2.625rem + 1.25vw, 3.75rem); /* 60px|46px */
 
     --font-serif: "BiroScriptreduced", serif;
     --font-sans: "Outfit", sans-serif;
@@ -57,13 +58,13 @@ body {
 /******** Elements ********/
 
 h1 {
-  @apply text-3xl font-serif leading-none;
+  @apply text-4xl font-serif leading-none;
 }
 
 h2 {
-  @apply text-2xl font-serif leading-tight;
+  @apply text-3xl font-serif leading-tight;
 }
 
 h3 {
-  @apply text-xl font-serif leading-tight;
+  @apply text-2xl font-serif leading-tight;
 }

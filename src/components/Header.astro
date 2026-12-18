@@ -1,11 +1,15 @@
-<header>
+---
+import bgImage from "../assets/nav-bg-taupe.png";
+---
+
+<header class="sticky top-0 left-0 py-4 w-full lg:py-12">
     <div class="container">
-        <nav>
-            <ul>
-                <li><a href="/">Home</a></li>
-                <li><a href="/#work">My work</a></li>
-                <li><a href="/about">About me</a></li>
-                <li><a href="/contact">Contact</a></li>
+        <nav class="mx-auto w-fit px-2xs py-xs bg-size-[100%_100%]" style={`background-image: url(${bgImage.src})`}>
+            <ul class="flex flex-wrap justify-center gap-2xs">
+                <li><a href="/" class="px-sm py-xs font-serif text-xl">Home</a></li>
+                <li><a href="/#work" class="px-sm py-2xs font-serif text-xl">My work</a></li>
+                <li><a href="/about" class="px-sm py-2xs font-serif text-xl">About me</a></li>
+                <li><a href="/contact" class="px-sm py-2xs font-serif text-xl">Contact</a></li>
             </ul>
         </nav>
     </div>
