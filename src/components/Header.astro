@@ -1,5 +1,10 @@
 ---
-import bgImage from "../assets/nav-bg-taupe.png";
+import bgImageDark from "../assets/nav-bg-taupe.png";
+import bgImageLight from "../assets/nav-bg-pale-taupe.png";
+
+const { theme } = Astro.props;
+
+const bgImage = theme === 'light' ? bgImageLight : bgImageDark;
 ---
 
 <header class="sticky top-0 left-0 py-4 w-full lg:py-12">
@@ -9,7 +14,7 @@ import bgImage from "../assets/nav-bg-taupe.png";
                 <li><a href="/" class="px-sm py-xs font-serif text-xl">Home</a></li>
                 <li><a href="/#work" class="px-sm py-2xs font-serif text-xl">My work</a></li>
                 <li><a href="/about" class="px-sm py-2xs font-serif text-xl">About me</a></li>
-                <li><a href="/contact" class="px-sm py-2xs font-serif text-xl">Contact</a></li>
+                <li><a href="/#contact" class="px-sm py-2xs font-serif text-xl">Contact</a></li>
             </ul>
         </nav>
     </div>
