@@ -68,3 +68,23 @@ h2 {
 h3 {
   @apply text-2xl font-serif leading-tight;
 }
+
+p + p {
+  @apply mt-xs;
+}
+
+/******** Sections ********/
+
+.paper-bg {
+  @apply flex px-[13%] py-[12%] aspect-[800/1100] bg-size-[125%_115%] bg-no-repeat bg-center;
+  background-image: url('../assets/paper-bg-mob.webp');
+
+  @media (min-width: theme('screens.sm')) {
+    @apply px-[16%] bg-size-[115%_115%];
+  }
+
+  @media (min-width: theme('screens.md')) {
+    @apply px-[10%] py-[12%] aspect-[1100/800] bg-size-[100%_100%];
+    background-image: url('../assets/paper-bg.webp');
+  }
+}

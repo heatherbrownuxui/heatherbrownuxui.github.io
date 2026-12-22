@@ -6,6 +6,7 @@ import Footer from '../components/Footer.astro';
 
 const { 
 	title,
+	headerPosition = 'relative',
 	theme = 'dark'
 } = Astro.props;
 ---
@@ -22,7 +23,7 @@ const {
 	</head>
 
 	<body>
-        <Header theme={theme} />
+        <Header position={headerPosition} theme={theme} />
 
 		<main>
 			<slot />

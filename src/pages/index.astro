@@ -1,8 +1,37 @@
 ---
 import Layout from '../layouts/Layout.astro';
+
+import heroBgImage from "../assets/home-hero.webp";
+import heroAsideImage from "../assets/home-polaroid.webp";
 ---
 
-<Layout title="Heather Brown | UX/UI Designer">
+<Layout title="Heather Brown | UX/UI Designer" headerPosition="absolute">
+	<section class="hero relative aspect-[1440/800] py-lg lg:pt-[10%]">
+		<img src={heroBgImage.src} class="absolute inset-0 w-full h-full object-cover" />
+
+		<div class="relative sm:container">
+			<div class="flex flex-col items-center mx-auto max-w-[72rem] lg:flex-row lg:justify-center lg:items-start">
+				<img src={heroAsideImage.src} class="z-[1] mb-[-13%] w-[340px] lg:mt-[10%] lg:mb-0 lg:mr-[-9%] lg:w-[30%]" />
+
+				<div class="paper-bg items-start w-full max-w-[50rem] md:items-center lg:w-[70%]">
+					<div class="md:p-sm lg:p-0">
+						<h1 class="mb-2xs">Hi! I'm Heather</h1>
+
+						<p>UX/UI Designer passionate about creating meaningful digital experiences that connect people, build trust and drive conversion. With a degree in Games Design, I bring a strong foundation in designing for engagement, education and enjoyment, applying these principles to user-centred design and marketing.</p>
+
+						<p>I believe effective design starts with understanding people. I'm driven by creating experiences that empower customers to make informed decisions, strengthen brand communities and help businesses build meaningful, lasting relationships with their audiences.</p>
+
+						<ul class="flex flex-wrap -ml-sm mt-xs">
+							<li><a href="/#work" class="px-sm py-2xs font-serif text-xl">My work</a></li>
+							<li><a href="/about" class="px-sm py-2xs font-serif text-xl">About me</a></li>
+							<li><a href="/#contact" class="px-sm py-2xs font-serif text-xl">Contact</a></li>
+						</ul>
+					</div>
+				</div>
+			</div>
+		</div>
+	</section>
+
 	<section>
 		<div class="container">
 			<h1>Heading 1</h1>

@@ -1,8 +1,29 @@
 ---
 import Layout from '../layouts/Layout.astro';
+
+import heroBgImage from "../assets/about-hero.webp";
+import heroAsideImage from "../assets/about-polaroid.webp";
 ---
 
-<Layout title="About | Heather Brown | UX/UI Designer">
+<Layout title="About | Heather Brown | UX/UI Designer" headerPosition="absolute">
+	<section class="hero relative aspect-[1440/800] py-lg lg:pt-[10%]">
+		<img src={heroBgImage.src} class="absolute inset-0 w-full h-full object-cover" />
+
+		<div class="relative sm:container">
+			<div class="flex flex-col items-center mx-auto max-w-[72rem] lg:flex-row-reverse lg:justify-center lg:items-start">
+				<img src={heroAsideImage.src} class="z-[1] mb-[-100%] w-[480px] md:mb-[-30%] lg:mb-0 lg:ml-[-15%] lg:w-[40%]" />
+
+				<div class="paper-bg w-full items-end max-w-[50rem] md:items-center lg:w-[60%]">
+					<div class="md:p-sm">
+						<h1 class="mb-2xs">More about me</h1>
+
+						<p>Bringing ideas to life, minus the Frankenstein consequences.</p>
+					</div>
+				</div>
+			</div>
+		</div>
+	</section>
+
 	<section>
 		<div class="container">
 			About
