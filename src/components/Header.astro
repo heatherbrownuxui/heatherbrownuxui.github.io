@@ -8,17 +8,20 @@ const {
 } = Astro.props;
 
 const bgImage = theme === 'light' ? bgImageLight : bgImageDark;
+
+const isAboutPage = Astro.url.pathname === '/about';
+const contactLink = isAboutPage ? '#contact' : '/#contact';
 ---
 
 <header class="sticky top-0 left-0 w-full z-10">
-    <div class={`${position} top-0 left-0 w-full py-4 lg:py-12`}>
+    <div class={`${position} top-0 left-0 w-full py-4 pointer-events-none lg:py-12`}>
         <div class="container">
             <nav class="mx-auto w-fit px-2xs py-xs bg-size-[100%_100%] bg-no-repeat" style={`background-image: url(${bgImage.src})`}>
-                <ul class="flex flex-wrap justify-center gap-2xs">
+                <ul class="flex flex-wrap justify-center gap-2xs pointer-events-auto">
                     <li><a href="/" class="px-sm py-xs font-serif text-xl">Home</a></li>
                     <li><a href="/#work" class="px-sm py-2xs font-serif text-xl">My work</a></li>
                     <li><a href="/about" class="px-sm py-2xs font-serif text-xl">About me</a></li>
-                    <li><a href="/#contact" class="px-sm py-2xs font-serif text-xl">Contact</a></li>
+                    <li><a href={contactLink} class="px-sm py-2xs font-serif text-xl">Contact</a></li>
                 </ul>
             </nav>
         </div>
