@@ -1,12 +1,13 @@
 ---
 import Layout from '../layouts/Layout.astro';
+import Contact from '../components/Contact.astro';
 
 import heroBgImage from "../assets/home-hero.webp";
 import heroAsideImage from "../assets/home-polaroid.webp";
 ---
 
 <Layout title="Heather Brown | UX/UI Designer" headerPosition="absolute">
-	<section class="hero relative aspect-[1440/800] py-lg lg:pt-[10%]">
+	<section class="relative aspect-[1440/800] py-lg lg:pt-[10%] lg:pb-md">
 		<img src={heroBgImage.src} class="absolute inset-0 w-full h-full object-cover" />
 
 		<div class="relative sm:container">
@@ -32,25 +33,43 @@ import heroAsideImage from "../assets/home-polaroid.webp";
 		</div>
 	</section>
 
-	<section>
+	<section class="bg-chalk py-xl">
 		<div class="container">
-			<h1>Heading 1</h1>
-			<h2>Heading 2</h2>
-			<h3>Heading 3</h3>
+			<h2>Companies I've designed for</h2>
 
-			<p>Paragraph</p>
+			<div class="grid grid-cols-2 gap-xs mt-md lg:grid-cols-4 lg:gap-sm">
+				<div class="flex items-center justify-center p-xs bg-seashell">Logo</div>
+				<div class="flex items-center justify-center p-xs bg-off-white">Logo</div>
+				<div class="flex items-center justify-center p-xs bg-seashell">Logo</div>
+				<div class="flex items-center justify-center p-xs bg-off-white">Logo</div>
+			</div>
 		</div>
 	</section>
 
-	<section>
+	<section id="work" class="bg-seashell py-xl">
 		<div class="container">
-			Clients
+			<h2>Examples of my work</h2>
+
+			<div class="grid grid-cols-1 gap-lg mt-md lg:grid-cols-3">
+				<div><a href="/work/healthy-smile-pharmacy-pdp">HSP PDP</a></div>
+				<div><a href="/work/santander-foundation">Santander Foundation UK</a></div>
+				<div><a href="/work/healthy-smile-pharmacy-email">HSP Email</a></div>
+			</div>
 		</div>
 	</section>
 
-	<section id="work">
+	<section class="bg-off-white py-xl">
 		<div class="container">
-			Work
+			<h2>Companies I've developed for</h2>
+
+			<div class="grid grid-cols-2 gap-xs mt-md lg:grid-cols-4 lg:gap-sm">
+				<div class="flex items-center justify-center p-xs bg-seashell">Logo</div>
+				<div class="flex items-center justify-center p-xs bg-chalk">Logo</div>
+				<div class="flex items-center justify-center p-xs bg-seashell">Logo</div>
+				<div class="flex items-center justify-center p-xs bg-chalk">Logo</div>
+			</div>
 		</div>
-	</section>
+	</section>	
+	
+	<Contact />
 </Layout>
