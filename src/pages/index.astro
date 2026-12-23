@@ -4,7 +4,45 @@ import Contact from '../components/Contact.astro';
 
 import heroBgImage from "../assets/home-hero.webp";
 import heroAsideImage from "../assets/home-polaroid.webp";
+
+import brcLogo from "../assets/brc-logo.png";
+import crownPaintsProfessionalLogo from "../assets/crown-paints-professional-logo.png";
+import dentalDirectLogo from "../assets/dental-direct-logo.png";
+import dentocareProfessionalLogo from "../assets/dentocare-professional-logo.png";
+import fiaLogo from "../assets/fia-logo.png";
+import foundherFireLogo from "../assets/foundher-fire-logo.png";
+import healthySmilePharmacyLogo from "../assets/healthy-smile-pharmacy-logo.png";
+import heyloLogo from "../assets/heylo-logo.png";
+import longridgeFoodbankLogo from "../assets/longridge-foodbank-logo.png";
+import oqoLogo from "../assets/oqo-logo.png";
+import prestonsLogo from "../assets/prestons-logo.png";
 import santanderFoundationLogo from "../assets/santander-foundation-logo.png";
+import spectacle1286Logo from "../assets/spectacle-1286-logo.png";
+import suttonsLogo from "../assets/suttons-logo.png";
+import whirlpoolBathSpaCoLogo from "../assets/whirlpool-bath-spa-co-logo.png";
+import willpowdersLogo from "../assets/willpowders-logo.png";
+
+const designLogos = [
+	santanderFoundationLogo,
+	healthySmilePharmacyLogo,
+	dentocareProfessionalLogo,
+	oqoLogo,
+	heyloLogo,
+	willpowdersLogo,
+	dentalDirectLogo,
+	spectacle1286Logo,
+	whirlpoolBathSpaCoLogo,
+	longridgeFoodbankLogo,
+	foundherFireLogo
+];
+
+const developmentLogos = [
+	prestonsLogo,
+	fiaLogo,
+	crownPaintsProfessionalLogo,
+	suttonsLogo,
+    brcLogo
+];
 ---
 
 <Layout title="Heather Brown | UX/UI Designer" headerPosition="absolute">
@@ -38,11 +76,12 @@ import santanderFoundationLogo from "../assets/santander-foundation-logo.png";
 		<div class="container">
 			<h2>Companies I<span class="font-caveat">'</span>ve designed for</h2>
 
-			<div class="grid grid-cols-2 gap-xs mt-md lg:grid-cols-4 lg:gap-sm">
-				<div class="flex items-center justify-center p-xs bg-seashell">Logo</div>
-				<div class="flex items-center justify-center p-xs bg-off-white">Logo</div>
-				<div class="flex items-center justify-center p-xs bg-seashell">Logo</div>
-				<div class="flex items-center justify-center p-xs bg-off-white">Logo</div>
+			<div class="logo-grid grid grid-cols-2 gap-xs mt-md md:grid-cols-4 lg:gap-sm">
+				{designLogos.map((logo) => (
+					<div class="logo-item flex items-center justify-center aspect-[300/100]">
+						<img src={logo.src} class="max-w-[85%] max-h-[50%] object-contain opacity-70" alt="Partner logo" loading="lazy" />
+					</div>
+				))}
 			</div>
 		</div>
 	</section>
@@ -63,11 +102,12 @@ import santanderFoundationLogo from "../assets/santander-foundation-logo.png";
 		<div class="container">
 			<h2>Companies I<span class="font-caveat">'</span>ve developed for</h2>
 
-			<div class="grid grid-cols-2 gap-xs mt-md lg:grid-cols-4 lg:gap-sm">
-				<div class="flex items-center justify-center p-xs bg-seashell">Logo</div>
-				<div class="flex items-center justify-center p-xs bg-chalk">Logo</div>
-				<div class="flex items-center justify-center p-xs bg-seashell">Logo</div>
-				<div class="flex items-center justify-center p-xs bg-chalk">Logo</div>
+			<div class="logo-grid alt grid grid-cols-2 gap-xs mt-md md:grid-cols-4 lg:grid-cols-5 lg:gap-sm">
+				{developmentLogos.map((logo) => (
+					<div class="logo-item flex items-center justify-center aspect-[300/100]">
+						<img src={logo.src} class="max-w-[85%] max-h-[50%] object-contain opacity-70" alt="Partner logo" loading="lazy" />
+					</div>
+				))}
 			</div>
 		</div>
 	</section>	

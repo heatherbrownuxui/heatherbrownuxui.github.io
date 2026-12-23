@@ -89,3 +89,36 @@ p + p {
     background-image: url('../assets/paper-bg.webp');
   }
 }
+
+.logo-grid {
+  --color-base: var(--color-seashell);
+  --color-contrast: var(--color-off-white);
+
+  .logo-item {
+    @apply bg-(--color-base);
+
+    &:nth-child(4n + 2),
+    &:nth-child(4n + 3) {
+      @apply max-md:bg-(--color-contrast);
+    }
+
+    &:nth-child(8n + 2),
+    &:nth-child(8n + 4),
+    &:nth-child(8n + 5),
+    &:nth-child(8n + 7) {
+      @apply md:bg-(--color-contrast);
+    }
+  }
+
+  &.alt {
+    --color-contrast: var(--color-chalk);
+
+    .logo-item {
+      @apply lg:bg-(--color-base);
+      
+      &:nth-child(even) {
+        @apply lg:bg-(--color-contrast);
+      }
+    }
+  }
+}
