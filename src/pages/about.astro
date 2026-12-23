@@ -4,6 +4,14 @@ import Contact from '../components/Contact.astro';
 
 import heroBgImage from "../assets/about-hero.webp";
 import heroAsideImage from "../assets/about-polaroid.webp";
+
+import bioPolaroid1 from "../assets/bio-polaroid-1.webp";
+import bioPolaroid2 from "../assets/bio-polaroid-2.webp";
+import bioPolaroid3 from "../assets/bio-polaroid-3.webp";
+import bioPolaroid4 from "../assets/bio-polaroid-4.webp";
+import coffeeRingBg from "../assets/coffee-ring-bg.webp";
+import pawPrints1 from "../assets/paw-prints-1.webp";
+import pawPrints2 from "../assets/paw-prints-2.webp";
 ---
 
 <Layout title="About | Heather Brown | UX/UI Designer" headerPosition="absolute">
@@ -12,7 +20,7 @@ import heroAsideImage from "../assets/about-polaroid.webp";
 
 		<div class="relative sm:container">
 			<div class="flex flex-col items-center mx-auto max-w-[72rem] lg:flex-row-reverse lg:justify-center lg:items-start">
-				<img src={heroAsideImage.src} class="z-[1] mb-[-100%] w-[480px] md:mb-[-30%] lg:mb-0 lg:ml-[-15%] lg:w-[40%]" alt="Polaroids of Heather with the caption 'I will never have enough books'" />
+				<img src={heroAsideImage.src} class="z-[1] mb-[-108%] w-[480px] md:mb-[-30%] lg:mb-0 lg:ml-[-15%] lg:w-[40%]" alt="Polaroids of Heather with the caption 'I will never have enough books'" />
 
 				<div class="paper-bg w-full items-end max-w-[50rem] md:items-center lg:w-[60%]">
 					<div class="md:p-sm">
@@ -25,30 +33,42 @@ import heroAsideImage from "../assets/about-polaroid.webp";
 		</div>
 	</section>
 
-	<section class="py-xl">
+	<section class="relative py-xl overflow-hidden lg:pb-24">
 		<div class="container">
-			<div class="mx-auto max-w-[37.5rem]">
-				<p>I'm a UX/UI designer who believes the best design starts with understanding people. What they need, what they're looking for and what might be getting in their way. I love the challenge of turning ideas and problems into clear, engaging digital experiences. But, good design has to go beyond how something looks. It needs to have purpose, solve problems and make the experience better for the person using it.</p>
+			<div class="relative mx-auto max-w-[37.5rem]">
+				<div class="hidden absolute top-0 left-1/2 -translate-x-1/2 w-full h-full md:block">
+					<img src={coffeeRingBg.src} class="absolute w-[500px] top-[-10px] right-[-620px]" alt="" />
+					<img src={pawPrints1.src} class="absolute w-[320px] bottom-[-100px] right-[-450px]" alt="" />
+					<img src={pawPrints2.src} class="absolute w-[160px] top-[390px] left-[-380px]" alt="" />
+					<img src={bioPolaroid1.src} class="absolute top-[-14px] left-[-370px] w-[340px]" alt="Polaroids of cats Penny and Bonks with the caption 'Meet Penny and Bonks. They will insist on making themselves known'" />
+					<img src={bioPolaroid2.src} class="absolute w-[470px] top-[280px] right-[-470px]" alt="Polaroids of Heather's bookshelves with the caption 'I would love to say the cats are my pride and joy but it is the bookshelves'" />
+					<img src={bioPolaroid3.src} class="absolute w-[390px] top-[750px] left-[-390px]" alt="Polaroids of Heather in Disneyland with the caption 'Disneyland is my happy place'" />
+					<img src={bioPolaroid4.src} class="absolute w-[340px] bottom-[240px] right-[-540px]" alt="Polaroid of cat Bonks with the caption 'Bonks'" />
+				</div>
 
-				<p>Ultimately, without someone at the other end of a product wanting to buy it, use it or come back to it, it isn't doing its job. No matter how pretty the website is.</p>
+				<div class="relative">
+					<p>I'm a UX/UI designer who believes the best design starts with understanding people. What they need, what they're looking for and what might be getting in their way. I love the challenge of turning ideas and problems into clear, engaging digital experiences. But, good design has to go beyond how something looks. It needs to have purpose, solve problems and make the experience better for the person using it.</p>
 
-				<p>I see my role as more than just designing interfaces; it's about understanding the people using them and making sure their needs are represented. That means creating experiences that remove friction, build confidence and give people the information they need to make decisions. When you put users first, you're not just making things better for them — you're creating better outcomes for your business, too.</p>
+					<p>Ultimately, without someone at the other end of a product wanting to buy it, use it or come back to it, it isn't doing its job. No matter how pretty the website is.</p>
 
-				<h2 class="mt-lg mb-2xs">How I got here</h2>
+					<p>I see my role as more than just designing interfaces; it's about understanding the people using them and making sure their needs are represented. That means creating experiences that remove friction, build confidence and give people the information they need to make decisions. When you put users first, you're not just making things better for them — you're creating better outcomes for your business, too.</p>
 
-				<p>I grew up in fantasy worlds. Whether it was Narnia or Camp Half-Blood in books, the LEGO Star Wars PS2 game, making sure my horse in Red Dead Redemption 2 had the best possible life, or watching Starfall in Velaris, the creative industry shaped the person I am today. Arts in every form continue to inspire me, whether that's going to the ballet, cosying up with a book, watching documentaries about how Disney Imagineering teams bring experiences to life or, most recently, playing GTA VI. It all finds its way into what I do.</p>
+					<h2 class="mt-lg mb-2xs">How I got here</h2>
 
-				<p>I knew from a young age (cliché, but I was a child on a mission) that I wanted to work in the arts. Originally, that meant Games Design. I wanted to create the worlds I'd grown up playing in, and did everything I could to pursue it, even landing work experience at a football management game. If you know me and how spectacularly uninterested I am in sports, you'll appreciate the irony.</p>
+					<p>I grew up in fantasy worlds. Whether it was Narnia or Camp Half-Blood in books, the LEGO Star Wars PS2 game, making sure my horse in Red Dead Redemption 2 had the best possible life, or watching Starfall in Velaris, the creative industry shaped the person I am today. Arts in every form continue to inspire me, whether that's going to the ballet, cosying up with a book, watching documentaries about how Disney Imagineering teams bring experiences to life or, most recently, playing GTA VI. It all finds its way into what I do.</p>
 
-				<p>As I grew, I realised Game Design ultimately wasn't where I wanted to end up. My degree did teach me that what really fascinated me was user engagement. How do we use gamification to encourage people to do things they might otherwise resist? What makes it work on a human level, and what good can come from it? Towards the end of my degree, I had the opportunity to work with my local city council on developing their reading scheme, SCART. It's still one of my proudest achievements. Bringing together education, games, character design and reading, it was everything I loved in one project. SCART ran for over three years, and seeing children holding certificates featuring characters I'd designed, alongside booklets full of their reading achievements, was an absolute honour.</p>
+					<p>I knew from a young age (cliché, but I was a child on a mission) that I wanted to work in the arts. Originally, that meant Games Design. I wanted to create the worlds I'd grown up playing in, and did everything I could to pursue it, even landing work experience at a football management game. If you know me and how spectacularly uninterested I am in sports, you'll appreciate the irony.</p>
 
-				<p>I then found my way into development, starting my coding journey with a healthy dose of spite. Having been told I'd chosen A-levels back in college that were too arts-based and should consider something else, I was perhaps a little determined to prove a point. I completed the two-year course, achieved full marks in my coursework and took home the School of Computing & ICT Award for Excellence. I also helped influence how the college presented computing to students beyond the usual maths crowd. Naturally, I then went on to work as a Front-End Developer.</p>
+					<p>As I grew, I realised Game Design ultimately wasn't where I wanted to end up. My degree did teach me that what really fascinated me was user engagement. How do we use gamification to encourage people to do things they might otherwise resist? What makes it work on a human level, and what good can come from it? Towards the end of my degree, I had the opportunity to work with my local city council on developing their reading scheme, SCART. It's still one of my proudest achievements. Bringing together education, games, character design and reading, it was everything I loved in one project. SCART ran for over three years, and seeing children holding certificates featuring characters I'd designed, alongside booklets full of their reading achievements, was an absolute honour.</p>
 
-				<p>My first development role gave me more than just technical skills. I made lifelong friends who helped shape the designer I am today, learnt how to be really bad at things (and discovered that making mistakes wasn't, in fact, the end of the world) and, most importantly, learnt how to ask for help. I also learnt what a genuinely good mentor looks like. The Front-End Developer I worked alongside taught me everything she could, always holding a hand out to pull me up with her. She paved the way for my success, and the experience fundamentally shaped how I approach teamwork, supporting others and sharing knowledge. It's something I carry into every role, and I hope I make her proud.</p>
+					<p>I then found my way into development, starting my coding journey with a healthy dose of spite. Having been told I'd chosen A-levels back in college that were too arts-based and should consider something else, I was perhaps a little determined to prove a point. I completed the two-year course, achieved full marks in my coursework and took home the School of Computing & ICT Award for Excellence. I also helped influence how the college presented computing to students beyond the usual maths crowd. Naturally, I then went on to work as a Front-End Developer.</p>
 
-				<p>Eventually, finding my way back into design felt inevitable. I need to create, and (thanks, Mary Shelley and two years of studying Frankenstein) to bring ideas to life, ideally, without the consequences Victor faced. I'm not quite that high stakes. Saying you're passionate about anything in the corporate and marketing landscape can feel a little disingenuous, but for lack of a better word, I am passionate about understanding users and putting their needs at the forefront of every decision.</p>
+					<p>My first development role gave me more than just technical skills. I made lifelong friends who helped shape the designer I am today, learnt how to be really bad at things (and discovered that making mistakes wasn't, in fact, the end of the world) and, most importantly, learnt how to ask for help. I also learnt what a genuinely good mentor looks like. The Front-End Developer I worked alongside taught me everything she could, always holding a hand out to pull me up with her. She paved the way for my success, and the experience fundamentally shaped how I approach teamwork, supporting others and sharing knowledge. It's something I carry into every role, and I hope I make her proud.</p>
 
-				<p>Thanks for taking the time to read my short novel on my career. I'm working on my brevity. It is one of the reasons I like working with content writers, though. It's still a skill I'm developing.</p>
+					<p>Eventually, finding my way back into design felt inevitable. I need to create, and (thanks, Mary Shelley and two years of studying Frankenstein) to bring ideas to life, ideally, without the consequences Victor faced. I'm not quite that high stakes. Saying you're passionate about anything in the corporate and marketing landscape can feel a little disingenuous, but for lack of a better word, I am passionate about understanding users and putting their needs at the forefront of every decision.</p>
+
+					<p>Thanks for taking the time to read my short novel on my career. I'm working on my brevity. It is one of the reasons I like working with content writers, though. It's still a skill I'm developing.</p>
+				</div>
 			</div>
 		</div>
 	</section>
