@@ -22,6 +22,10 @@ import suttonsLogo from "../assets/suttons-logo.png";
 import whirlpoolBathSpaCoLogo from "../assets/whirlpool-bath-spa-co-logo.png";
 import willpowdersLogo from "../assets/willpowders-logo.png";
 
+import healthySmilePharmacyPDPCover from "../assets/healthy-smile-pharmacy-pdp-cover.webp";
+import santanderFoundationCover from "../assets/santander-foundation-cover.webp";
+import healthySmilePharmacyEmailCover from "../assets/healthy-smile-pharmacy-email-cover.webp";
+
 const designLogos = [
 	santanderFoundationLogo,
 	healthySmilePharmacyLogo,
@@ -90,10 +94,24 @@ const developmentLogos = [
 		<div class="container">
 			<h2>Examples of my work</h2>
 
-			<div class="grid grid-cols-1 gap-lg mt-md lg:grid-cols-3">
-				<div><a href="/work/healthy-smile-pharmacy-pdp">HSP PDP</a></div>
-				<div><a href="/work/santander-foundation">Santander Foundation UK</a></div>
-				<div><a href="/work/healthy-smile-pharmacy-email">HSP Email</a></div>
+			<div class="grid grid-cols-1 gap-xl mt-md lg:grid-cols-3">
+				<div>
+					<a href="/work/healthy-smile-pharmacy-pdp" aria-label="Read about UX UI for Healthy Smile Pharmacy's Product Display Page">
+						<img src={healthySmilePharmacyPDPCover.src} class="w-full object-contain" alt="UX UI for Healthy Smile Pharmacy's Product Display Pages" loading="lazy" />
+					</a>
+				</div>
+
+				<div>
+					<a href="/work/santander-foundation" aria-label="Read about UX UI design for Santander Foundation UK">
+						<img src={santanderFoundationCover.src} class="w-full object-contain" alt="UX UI design for Santander Foundation UK" loading="lazy" />
+					</a>
+				</div>
+
+				<div>
+					<a href="/work/healthy-smile-pharmacy-email" aria-label="Read about email design for Healthy Smile Pharamcy">
+						<img src={healthySmilePharmacyEmailCover.src} class="w-full object-contain" alt="Email design for Product Education and Support Flows for Healthy Smile Pharamcy" loading="lazy" />
+					</a>
+				</div>
 			</div>
 		</div>
 	</section>
