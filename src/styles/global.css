@@ -1,4 +1,4 @@
-@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Caveat:wght@400..700&family=Outfit:wght@100..900&display=swap');
 @import "tailwindcss";
 
 @font-face {
@@ -26,6 +26,7 @@
 
     --font-serif: "BiroScriptreduced", serif;
     --font-sans: "Outfit", sans-serif;
+    --font-caveat: "Caveat", sans-serif;
 
     --color-black: #373832;
     --color-taupe: #A39081CC;
