@@ -102,7 +102,7 @@ p + p {
 
 .paper-bg {
   @apply flex px-[13%] py-[12%] aspect-[800/1100] bg-size-[125%_115%] bg-no-repeat bg-center;
-  background-image: url('../assets/paper-bg-mob.webp');
+  background-image: url('../assets/global/paper-bg-mob.webp');
 
   @media (min-width: theme('screens.sm')) {
     @apply px-[16%] bg-size-[115%_115%];
@@ -110,7 +110,7 @@ p + p {
 
   @media (min-width: theme('screens.md')) {
     @apply px-[10%] py-[12%] aspect-[1100/800] bg-size-[100%_100%];
-    background-image: url('../assets/paper-bg.webp');
+    background-image: url('../assets/global/paper-bg.webp');
   }
 }
 
