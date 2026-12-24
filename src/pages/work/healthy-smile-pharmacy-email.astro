@@ -1,11 +1,32 @@
 ---
 import Layout from '../../layouts/Layout.astro';
+
+import healthySmilePharmacyPDPCover from "../../assets/healthy-smile-pharmacy-pdp-cover.webp";
+import santanderFoundationCover from "../../assets/santander-foundation-cover.webp";
 ---
 
 <Layout title="Healthy Smile Pharmacy Email Case Study | Heather Brown | UX/UI Designer" theme="light">
 	<section>
 		<div class="container">
 			Healthy Smile Pharmacy Email
+		</div>
+	</section>
+
+	<section class="bg-seashell py-xl">
+		<div class="container wide">
+			<div class="flex flex-col gap-md lg:flex-row lg:gap-xl">
+				<h2 class="shrink-0 self-center lg:w-1/3">Explore more examples of my work</h2>
+
+				<div class="grid grid-cols-1 gap-lg lg:grid-cols-2">
+					<a href="/work/healthy-smile-pharmacy-pdp" class="block" aria-label="Read about UX UI for Healthy Smile Pharmacy's Product Display Page">
+						<img src={healthySmilePharmacyPDPCover.src} class="w-full object-contain" alt="UX UI for Healthy Smile Pharmacy's Product Display Pages" loading="lazy" />
+					</a>
+
+					<a href="/work/santander-foundation" class="block" aria-label="Read about UX UI design for Santander Foundation UK">
+						<img src={santanderFoundationCover.src} class="w-full object-contain" alt="UX UI design for Santander Foundation UK" loading="lazy" />
+					</a>
+				</div>
+			</div>
 		</div>
 	</section>
 </Layout>
