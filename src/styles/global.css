@@ -40,12 +40,12 @@
     --spacing-xs: 1rem; /* 16px */
     --spacing-sm: 1.5rem; /* 24px */
     --spacing-md: clamp(1.5rem, 1.357rem + 0.714vw, 2rem); /* 32px|24px */
-    --spacing-lg: clamp(2rem, 1.857rem + 0.714vw, 2.5rem); /* 40px|32px */
-    --spacing-xl: clamp(2.5rem, 2.143rem + 1.786vw, 3.75rem); /* 60px|40px */
+    --spacing-lg: clamp(1.5rem, 1.214rem + 1.429vw, 2.5rem); /* 40px|24px */
+    --spacing-xl: clamp(1.875rem, 1.339rem + 2.679vw, 3.75rem); /* 60px|30px */
 }
 
 @utility container {
-  --inline-padding: clamp(1.25rem, 0.179rem + 5.357vw, 5rem);
+  --inline-padding: clamp(1.25rem, 0.893rem + 1.786vw, 2.5rem);
 
   @apply mx-auto px-(--inline-padding) max-w-[calc(80rem+(var(--inline-padding)*2))];
 
