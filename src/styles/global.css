@@ -92,6 +92,10 @@ h2 {
 
 h3 {
   @apply text-2xl font-serif leading-none;
+
+  &.alt {
+    @apply text-lg leading-tight;
+  }
 }
 
 p + p {
