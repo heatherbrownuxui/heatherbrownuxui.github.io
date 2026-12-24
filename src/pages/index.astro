@@ -50,7 +50,7 @@ const developmentLogos = [
 ---
 
 <Layout title="Heather Brown | UX/UI Designer" headerPosition="absolute">
-	<section class="relative aspect-[1440/800] py-lg lg:pt-[10%] lg:pb-md">
+	<section class="relative py-lg aspect-[1440/800] lg:pt-[10%] lg:pb-md">
 		<img src={heroBgImage.src} class="absolute inset-0 w-full h-full object-cover" alt="" />
 
 		<div class="relative sm:container">
@@ -59,7 +59,7 @@ const developmentLogos = [
 
 				<div class="paper-bg items-start w-full max-w-[50rem] md:items-center lg:w-[70%]">
 					<div class="md:p-sm lg:p-0">
-						<h1 class="mb-2xs">Hi<span class="font-caveat">!</span> I<span class="font-caveat">'</span>m Heather</h1>
+						<h1 class="mb-xs">Hi<span class="font-caveat">!</span> I<span class="font-caveat">'</span>m Heather</h1>
 
 						<p>UX/UI Designer passionate about creating meaningful digital experiences that connect people, build trust and drive conversion. With a degree in Games Design, I bring a strong foundation in designing for engagement, education and enjoyment, applying these principles to user-centred design and marketing.</p>
 
@@ -90,28 +90,22 @@ const developmentLogos = [
 		</div>
 	</section>
 
-	<section id="work" class="bg-seashell py-xl">
-		<div class="container">
+	<section id="work" class="bg-seashell scroll-mt-xl py-xl">
+		<div class="container wide">
 			<h2>Examples of my work</h2>
 
 			<div class="grid grid-cols-1 gap-xl mt-md lg:grid-cols-3">
-				<div>
-					<a href="/work/healthy-smile-pharmacy-pdp" aria-label="Read about UX UI for Healthy Smile Pharmacy's Product Display Page">
-						<img src={healthySmilePharmacyPDPCover.src} class="w-full object-contain" alt="UX UI for Healthy Smile Pharmacy's Product Display Pages" loading="lazy" />
-					</a>
-				</div>
+				<a href="/work/healthy-smile-pharmacy-pdp" class="block" aria-label="Read about UX UI for Healthy Smile Pharmacy's Product Display Page">
+					<img src={healthySmilePharmacyPDPCover.src} class="w-full object-contain" alt="UX UI for Healthy Smile Pharmacy's Product Display Pages" loading="lazy" />
+				</a>
 
-				<div>
-					<a href="/work/santander-foundation" aria-label="Read about UX UI design for Santander Foundation UK">
-						<img src={santanderFoundationCover.src} class="w-full object-contain" alt="UX UI design for Santander Foundation UK" loading="lazy" />
-					</a>
-				</div>
+				<a href="/work/santander-foundation" class="block" aria-label="Read about UX UI design for Santander Foundation UK">
+					<img src={santanderFoundationCover.src} class="w-full object-contain" alt="UX UI design for Santander Foundation UK" loading="lazy" />
+				</a>
 
-				<div>
-					<a href="/work/healthy-smile-pharmacy-email" aria-label="Read about email design for Healthy Smile Pharamcy">
-						<img src={healthySmilePharmacyEmailCover.src} class="w-full object-contain" alt="Email design for Product Education and Support Flows for Healthy Smile Pharamcy" loading="lazy" />
-					</a>
-				</div>
+				<a href="/work/healthy-smile-pharmacy-email" class="block" aria-label="Read about email design for Healthy Smile Pharamcy">
+					<img src={healthySmilePharmacyEmailCover.src} class="w-full object-contain" alt="Email design for Product Education and Support Flows for Healthy Smile Pharamcy" loading="lazy" />
+				</a>
 			</div>
 		</div>
 	</section>
