@@ -78,7 +78,7 @@ h1 {
   @apply text-5xl font-serif leading-[0.8];
 
   &.alt {
-    @apply text-3xl leading-none;
+    @apply text-3xl leading-[1.1];
   }
 }
 
