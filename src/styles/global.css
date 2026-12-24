@@ -21,8 +21,9 @@
     --text-lg: 1.75rem; /* 28px */
     --text-xl: 1.875rem; /* 30px */
     --text-2xl: 2rem; /* 32px */
-    --text-3xl: clamp(2.5rem, 2.321rem + 0.893vw, 3.125rem); /* 50px|40px */
-    --text-4xl: clamp(2.875rem, 2.625rem + 1.25vw, 3.75rem); /* 60px|46px */
+    --text-3xl: 2.5rem; /* 40px */
+    --text-4xl: clamp(2.5rem, 2.321rem + 0.893vw, 3.125rem); /* 50px|40px */
+    --text-5xl: clamp(2.875rem, 2.625rem + 1.25vw, 3.75rem); /* 60px|46px */
 
     --font-serif: "BiroScriptreduced", serif;
     --font-sans: "Outfit", sans-serif;
@@ -45,12 +46,21 @@
 }
 
 @utility container {
-  --inline-padding: clamp(1.25rem, 0.893rem + 1.786vw, 2.5rem);
+  --width: 80rem;
+  --padding: clamp(1.25rem, 0.893rem + 1.786vw, 2.5rem); /* 40px|20px */
 
-  @apply mx-auto px-(--inline-padding) max-w-[calc(80rem+(var(--inline-padding)*2))];
+  @apply mx-auto px-(--padding) max-w-[calc(var(--width)+(var(--padding)*2))];
+
+  &.tight {
+    --width: 56rem;
+  }
+
+  &.narrow {
+    --width: 68rem;
+  }
 
   &.wide {
-    @apply max-w-[calc(85rem+(var(--inline-padding)*2))];
+    --width: 85rem;
   }
 }
 
@@ -65,15 +75,23 @@ body {
 /******** Elements ********/
 
 h1 {
-  @apply text-4xl font-serif leading-[0.8];
+  @apply text-5xl font-serif leading-[0.8];
+
+  &.alt {
+    @apply text-3xl leading-none;
+  }
 }
 
 h2 {
-  @apply text-3xl font-serif leading-[0.9];
+  @apply text-4xl font-serif leading-[0.9];
+
+  &.alt {
+    @apply text-2xl;
+  }
 }
 
 h3 {
-  @apply text-2xl font-serif leading-tight;
+  @apply text-2xl font-serif leading-none;
 }
 
 p + p {
